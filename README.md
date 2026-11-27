@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+See my main profile at https://github.com/coreyx
+
 <!--
 **coreystruzan/coreystruzan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
